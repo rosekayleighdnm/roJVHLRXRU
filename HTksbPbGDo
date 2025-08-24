@@ -1,0 +1,13 @@
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+def generate_random_sequence(length):
+    return [random.randint(1, 100) for _ in range(length)]
+
+random_number = generate_random_number()
+random_sequence = generate_random_sequence(10)
+
+print("Random Number:", random_number)
+print("Random Sequence:", random_sequence)
